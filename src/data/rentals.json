@@ -1,0 +1,153 @@
+[
+  {
+    "rentalItem": {
+      "type": "bike",
+      "name": "Mountain Bike",
+      "pricePerHour": 5000,
+      "brand": "Giant"
+    },
+    "renter": {
+      "type": "person",
+      "name": "Alice",
+      "age": 30,
+      "gender": "female",
+      "rentals": [],
+      "paymentMethod": {
+        "type": "cash",
+        "amount": 85000
+      }
+    },
+    "startDate": "2025-12-01T10:00:00.000Z",
+    "endDate": "2025-12-01T13:00:00.000Z"
+  },
+  {
+    "rentalItem": {
+      "type": "car",
+      "name": "Tesla Model 3",
+      "pricePerHour": 20000,
+      "brand": "Tesla",
+      "model": "Model 3"
+    },
+    "renter": {
+      "type": "enterprise",
+      "name": "TechCorp",
+      "nif": "4000123456",
+      "stat": "12345678901234",
+      "rentals": [],
+      "paymentMethod": {
+        "type": "account",
+        "agency": "BNI Analakely",
+        "owner": "TechCorp",
+        "balance": 4929000,
+        "feeRate": 0.02
+      }
+    },
+    "startDate": "2025-12-02T09:00:00.000Z",
+    "endDate": "2025-12-02T12:30:00.000Z"
+  },
+  {
+    "rentalItem": {
+      "type": "computer",
+      "name": "MacBook Pro",
+      "pricePerHour": 15000,
+      "brand": "Apple",
+      "ram": 32
+    },
+    "renter": {
+      "type": "association",
+      "name": "Club Robotique",
+      "membersCount": 45,
+      "rentals": [],
+      "paymentMethod": {
+        "type": "cash",
+        "amount": 140000
+      }
+    },
+    "startDate": "2025-12-03T14:00:00.000Z",
+    "endDate": "2025-12-03T18:00:00.000Z"
+  },
+  {
+    "rentalItem": {
+      "type": "bike",
+      "name": "VTT",
+      "pricePerHour": 5000,
+      "brand": "Giant"
+    },
+    "renter": {
+      "type": "person",
+      "name": "Jean",
+      "paymentMethod": {
+        "type": "cash",
+        "amount": 10000
+      },
+      "age": 28,
+      "gender": "male"
+    },
+    "startDate": "2025-12-01T08:00:00.000Z",
+    "endDate": "2025-12-01T16:00:00.000Z"
+  },
+  {
+    "rentalItem": {
+      "type": "bike",
+      "name": "VTT",
+      "pricePerHour": 5000,
+      "brand": "Giant"
+    },
+    "renter": {
+      "type": "person",
+      "name": "Jean",
+      "paymentMethod": {
+        "type": "cash",
+        "amount": 10000
+      },
+      "age": 28,
+      "gender": "male"
+    },
+    "startDate": "2025-12-01T08:00:00.000Z",
+    "endDate": "2025-12-01T16:00:00.000Z"
+  },
+  {
+    "rentalItem": {
+      "type": "bike",
+      "name": "Vélo de course",
+      "pricePerHour": 5,
+      "brand": "Decathlon"
+    },
+    "renter": {
+      "type": "person",
+      "name": "Jean Dupont",
+      "paymentMethod": {
+        "type": "cash",
+        "amount": 30
+      },
+      "age": 30,
+      "gender": "male"
+    },
+    "startDate": "2024-01-15T07:00:00.000Z",
+    "endDate": "2024-01-15T11:00:00.000Z"
+  },
+  {
+    "rentalItem": {
+      "type": "car",
+      "name": "Toyota Corolla",
+      "pricePerHour": 25,
+      "brand": "Toyota",
+      "model": "Corolla 2023"
+    },
+    "renter": {
+      "type": "enterprise",
+      "name": "SARL Transport Express",
+      "paymentMethod": {
+        "type": "account",
+        "agency": "BNI",
+        "owner": "SARL Transport Express",
+        "balance": 3546.5,
+        "feeRate": 0.02
+      },
+      "nif": "123456789",
+      "stat": "987654321"
+    },
+    "startDate": "2024-01-16T05:00:00.000Z",
+    "endDate": "2024-01-18T14:00:00.000Z"
+  }
+]
